@@ -1,0 +1,1 @@
+Welcome to the HantaNet wiki! [Hantanet](https://cdcgov.github.io/HantaNet) is a standalone Hantavirus data visualization engine, based on MicrobeTrace. This site shows you a specific use-case scenario for MicrobeTrace, which is a secure, user-friendly visualization tool for epi and genomic data.
