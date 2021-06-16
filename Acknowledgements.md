@@ -1,4 +1,5 @@
-## Hantanet reference datasets and gene module visualizations: Roxana Cintron
+## Hantanet reference datasets and gene module visualizations: 
+Roxana Cintron
 
 ## MicrobeTrace team (past and current)
 **Past members:** Tony Boyles (conceptualization and development), Ellsworth Campbell (project lead), Jay Kim (development), Michael Chiu (development)
