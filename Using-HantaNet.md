@@ -1,0 +1,1 @@
+Use HantaNet to type your sequences using the pre-loaded reference dataset.
