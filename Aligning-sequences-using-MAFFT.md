@@ -5,16 +5,15 @@ MAFFT is a multiple sequence alignment tool available for online job submissions
 ### Quick guide on how to use the online version of MAFTT
 
 1. Access the online MAFFT tool and follow instructions in the website https://mafft.cbrc.jp/alignment/server/add_fragments.html?frommanual
-2. Upload a zip file with the Wuhan-Hu-1/2019 hCoV-19 reference sequence available from NCBI (29903 nt) in .txt format into the "Existing alignment" box
-3. Upload a zip file with the test dataset in .txt format into the "Fragmentary sequence(s)" box
-4. Provide a job name and email address to get results by email
-5. Change the following parameters in Advanced Settings for the MAFFT alignment:
+1. Upload a zip file with the test dataset in .txt format into the "Fragmentary sequence(s)" box
+1. Provide a job name and email address to get results by email
+1. Change the following parameters in Advanced Settings for the MAFFT alignment:
 
 * select Scoring matrix for nucleotide sequences: 20PAM
 * select (nwildcard) N is treated like a wildcard (this option keeps "N" runs aligned)
 
-6. MAFFT will send email with results within one hour of job submission (depending on server status)
-7. Save alignment as a FASTA file
+5. MAFFT will send email with results within one hour of job submission (depending on server status)
+6. Save alignment as a FASTA file
 
 ### Quick guide on how to download and run MAFTT in your computer
 
