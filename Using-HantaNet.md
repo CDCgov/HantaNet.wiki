@@ -1,4 +1,19 @@
 Use HantaNet to type your sequences using the pre-loaded reference dataset.
 
-Navigate to 
-On the main menu, click File
+Navigate to [https://cdcgov.github.io/HantaNet/](https://cdcgov.github.io/HantaNet/)
+
+* Select the segment for your sequences (S, M or L) in order to load the relevant reference set
+
+![image](https://user-images.githubusercontent.com/33426295/151882413-2c5ff239-5013-4a02-bb3b-7f9cf6a95e84.png)
+
+The reference network is loaded
+
+![image](https://user-images.githubusercontent.com/33426295/151882536-146ba898-a551-4a3e-987a-3edf43211199.png)
+
+* On the main menu, click **File** and **Add Data** 
+
+![image](https://user-images.githubusercontent.com/33426295/151882845-c32eedec-6c2b-4cad-bbc5-2c732f13c4fe.png)
+
+* Select your aligned sequence file (FASTA format) 
+* Once loaded, hit **Launch**
+
