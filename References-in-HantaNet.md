@@ -1,11 +1,13 @@
-### References
-* References available in Hantanet contain raw metadata and alignment fasta files sourced from GenBank/ViPR
-* NCBI Accession ID has been used to match three metadata with sequence data
-* Metadata files include virus strain classification (SNV, NYV, SEOV, etc)
-* MAFFT aligned reference sets available for S, M and L gene-specific sequences as three separate modules on Hantanet
-Clean and complete gene coding sequence (CDS); stop codon removed
-Reference collection dates: 1982 – 2017
+### Description of reference dataset
+* Three reference gene modules for the hantavirus segmented genome: **Small** (nucleocapsid), **Medium** (glycoprotein), **Large** (RNA-dependent RNA polymerase)
+* Reference datasets contain curated metadata and fasta files of aligned sequences (sourced from GenBank/ViPR)
+* Clean and complete gene coding sequence (CDS); stop codon removed
+* NCBI Accession ID is used to match the metadata with the sequence data
+* The same Virus ID is assigned to Small, Medium and Large gene sequences belonging to the same virus
+* Metadata files include strain classification of domestic hantaviruses (SNV, NYV, SEOV, etc)
+* Reference collection dates: 1982 – 2017
 
-### Views available
-* 2D Network: Uses TN93 substitution model to compute genetic distances, then builds a molecular network
-* Default genetic distance: 0.15 - 0.20 (hantavirus strain-specific)
+### View options available
+* Default view is **2D Network**: Uses TN93 substitution model to compute genetic distances, then builds a molecular network
+* **Default genetic distance**: 0.15 - 0.20 (hantavirus strain-specific clusters)
+* Build and customize dashboards with additional view options, including **Map** and **Phylogenetic Tree**
