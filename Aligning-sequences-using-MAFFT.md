@@ -22,9 +22,7 @@ Download MAFFT 7 (version 7.475, 2020/Nov) from the MAFFT-CBRC website and follo
 These steps were done using a PC with the following description:
 
 **Manufacturer**: Dell Inc.
-
 **PC Model**: Latitude 7400 2-in-1 Serial N Total RAM: 16127 MB
-
 **Drive C Capacity**: 487246 MB (77% free)
   
 1. Download the MAFFT zip folder and follow the installation instructions (use the All-in-one package for Windows)
