@@ -1,4 +1,4 @@
-## MAFFT (Multiple Alignment using Fast Fourier Transform)
+## Aligning sequences using MAFFT (Multiple Alignment using Fast Fourier Transform)
 
 MAFFT is a multiple sequence alignment tool available for online job submissions or for download into a PC or workstation. In the online version, a result page with a URL similar to https://mafft.cbrc.jp/alignment/server/spool/_ho.210128090610553ohuTlbaK9CXQxxxxx.html can be accessed by anyone who knows this URL. The input files and results are temporarily stored in the MAFFT server and deleted after 96 hours of receiving the email with your alignment results. Alternatively, for strictly confidential data, it is recommended to download MAFFT onto your computer.
 
