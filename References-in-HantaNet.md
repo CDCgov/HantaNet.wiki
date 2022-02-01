@@ -7,7 +7,7 @@
 * The same Virus ID is assigned to Small, Medium and Large gene sequences belonging to the same virus
 * Reference collection dates: 1982 – 2017
 
-### View options available
+### Available view options 
 * Default view is **2D Network**: Uses TN93 substitution model to compute genetic distances, then builds a molecular network
 * **Default genetic distance**: 0.15 - 0.20 (hantavirus strain-specific clusters)
 * Build and customize dashboards with additional view options, including **Map** and **Phylogenetic Tree**
