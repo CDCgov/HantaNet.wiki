@@ -1,4 +1,4 @@
-### Description of hantavirus reference dataset
+### Description
 * Three reference gene modules for the hantavirus segmented genome: **Small** (nucleocapsid), **Medium** (glycoprotein), **Large** (RNA-dependent RNA polymerase)
 * Contain curated metadata and fasta files of aligned sequences (sourced from GenBank/ViPR)
 * Metadata files include strain classification of domestic hantaviruses (SNV, NYV, SEOV, etc)
