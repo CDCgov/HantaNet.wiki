@@ -6,20 +6,25 @@
 
 ![image](https://user-images.githubusercontent.com/33426295/151882413-2c5ff239-5013-4a02-bb3b-7f9cf6a95e84.png)
 
+
 3. The reference network is loaded
 
 ![image](https://user-images.githubusercontent.com/33426295/151882536-146ba898-a551-4a3e-987a-3edf43211199.png)
+
 
 4. On the main menu, click **File** and **Add Data**
 
 ![image](https://user-images.githubusercontent.com/33426295/151882845-c32eedec-6c2b-4cad-bbc5-2c732f13c4fe.png)
 
+
 5. Download the reference metadata *.csv* and aligned FASTA *.fas* files
-![image]
+
+![Ref-files](https://user-images.githubusercontent.com/71835013/152055392-228fe2fe-1a85-47d3-a09a-6d0ec8bb22dc.png)
+
 
 6. Add the new sequence information to the reference metadata *.csv* file and save with a new filename **_(Requires the addition of the new sequence identifier under the *Accession_ID* field but adding information to the other fields is optional; recommended to add additional features to the new sequences in the network visualizations)_**
 
-7. Use a multiple sequence alignment tool like MAFFT to align the new sequences against the aligned reference FASTA _**(Currently, HantaNet doesn't include a multiple sequence alignment tool; new sequences must be aligned against the HantaNet's reference alignment before loading them into HantaNet for classification)**_
+7. Use a multiple sequence alignment tool like MAFFT to align the new sequences against the aligned reference FASTA _**(Currently, HantaNet doesn't include a multiple sequence alignment tool; new sequences must be aligned against the HantaNet's reference alignment before loading them onto HantaNet for classification)**_
 
 _**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wiki/Sequence-Alignment-Protocols#aligning-sequences-using-mafft-multiple-alignment-using-fast-fourier-transform) for instructions on how to use MAFFT to align your sequences against the HantaNet's reference alignment**_
  
@@ -27,11 +32,15 @@ _**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wi
 
 9. Once loaded, click **Launch**
 
-10. The reference network is loaded with the new sequences; unpin nodes, re-scale the 2D network and pin nodes again 
-![image]
+10. The reference network is loaded with the new sequences; unpin nodes, re-scale the 2D network and pin nodes again
+
+![Adding-new-seqs](https://user-images.githubusercontent.com/71835013/152056396-f1061056-9a06-4414-a5fb-30ae76966b66.png)
+
 
 11. On the main menu, click **Settings** and adjust *Filtering Threshold* (genetic distance) and additional parameters as needed
-![image]
+
+![Settings-Parameters](https://user-images.githubusercontent.com/71835013/152054780-aa98643c-9a68-4f90-9449-ebcf800db9a3.png)
+
 
 12. Modify the **2D Network Settings** *(Nodes, Links, Network, Polygons)* as needed
-![image]
+![Network-Settings](https://user-images.githubusercontent.com/71835013/152055192-ede0ea61-953c-4f68-be73-cc3231eefd7d.png)
