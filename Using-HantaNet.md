@@ -21,7 +21,7 @@
 
 7. Convert the aligned reference FASTA *.fas* to a *.txt* file and save the new sequences in FASTA format as a separate *.txt* file with new filename **_(Recommend *.txt* file extension to align sequences using MAFFT)_**
 
-8. Use a multiple sequence alignment tool like MAFFT to align new sequences against the aligned reference FASTA file previously saved as *.txt* _**(Currently, HantaNet doesn't include a multiple sequence alignment tool; new sequences must be aligned against the HantaNet's reference alignment before loading them into HantaNet)**_
+8. Use a multiple sequence alignment tool like MAFFT to align new sequences against the aligned reference FASTA previously saved as *.txt* file _**(Currently, HantaNet doesn't include a multiple sequence alignment tool; new sequences must be aligned against the HantaNet's reference alignment before loading them into HantaNet)**_
 
 _**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wiki/Sequence-Alignment-Protocols#aligning-sequences-using-mafft-multiple-alignment-using-fast-fourier-transform) for instructions on how to use MAFFT to align your sequences against the HantaNet's reference alignment**_
 
