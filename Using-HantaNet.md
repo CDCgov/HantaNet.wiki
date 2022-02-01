@@ -26,3 +26,5 @@ _**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wi
 8. If needed, repeat steps 1-4 to load the new fasta alignment *.fas* and metadata *.csv* files _**(New metadata files are recommended to add additional features to the new sequences in the network visualizations but not required for classification)**_
 
 9. Once loaded, hit **Launch**
+
+10. On the main menu, click **Settings** and adjust *Filtering Threshold* (genetic distance) and additional parameters as needed.
