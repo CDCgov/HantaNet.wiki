@@ -38,4 +38,4 @@ These steps were done using a PC with the following description:
 7. Write new FASTA filename and add *.fasta* extension for the output file option, press **ENTER**
 8. Write “**3**” to select the output format *Fasta format / Sorted* (saves aligned sequences in sorted order and *FASTA format*) and press **ENTER**
 9. Write “**1**” to select *--auto strategy* (MAFFT will choose the best alignment option) and press **ENTER**
-10. Write **--thread -1** in the argument option (if needed, a list of additional arguments can be found here: [https://mafft.cbrc.jp/alignment/software/manual/manual.html#lbAI](https://mafft.cbrc.jp/alignment/software/manual/manual.html#lbAI))
+10. Write "**--thread -1**" in the argument option (if needed, a list of additional arguments can be found here: [https://mafft.cbrc.jp/alignment/software/manual/manual.html#lbAI](https://mafft.cbrc.jp/alignment/software/manual/manual.html#lbAI))
