@@ -38,5 +38,4 @@ _**Map Dashboard**_
 
 _**Transmission Networks**_
 
-![Overlay-epi-genetic-data](https://user-images.githubusercontent.com/71835013/152068995-52804e3f-88d9-4d6a-8d1f-8a19006d1352.png)
-
+![Overlay-epi-genetic-data](https://user-images.githubusercontent.com/71835013/152069114-2145c52e-703c-43e5-9fc1-84b5e5827b64.png)
