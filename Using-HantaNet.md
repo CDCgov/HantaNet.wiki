@@ -43,4 +43,6 @@ _**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wi
 
 
 12. Modify the **2D Network Settings** *(Nodes, Links, Network, Polygons)* as needed
+
 ![Network-Settings](https://user-images.githubusercontent.com/71835013/152055192-ede0ea61-953c-4f68-be73-cc3231eefd7d.png)
+
