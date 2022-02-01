@@ -1,4 +1,4 @@
-### Use HantaNet to classify your sequences using the pre-loaded reference dataset
+### Classify your sequences using the pre-loaded reference dataset
 
 Navigate to [https://cdcgov.github.io/HantaNet/](https://cdcgov.github.io/HantaNet/)
 
