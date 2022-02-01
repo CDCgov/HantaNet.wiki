@@ -4,8 +4,8 @@
 ![Reference-Gene-Modules](https://user-images.githubusercontent.com/71835013/152067905-9875278a-ffe5-460e-bba5-d1add1d91425.png)
 
 
-* Contain curated metadata and fasta files of aligned sequences (sourced from GenBank/ViPR)
-* Metadata files include strain classification of domestic hantaviruses (SNV, NYV, SEOV, etc)
+* Curated metadata and fasta files of aligned sequences (sourced from GenBank/ViPR)
+* Metadata files include strain classification of hantaviruses (SNV, NYV, SEOV, etc)
 * Fasta files include clean and complete gene coding sequence (CDS); stop codon removed
 * NCBI Accession ID is used to match the metadata with the sequence data
 * The same Virus ID is assigned to Small, Medium and Large gene sequences belonging to the same virus
