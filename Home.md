@@ -15,8 +15,8 @@ Welcome to the HantaNet wiki! [Hantanet](https://cdcgov.github.io/HantaNet) is a
 
 * Subtype and classify your sequences
 * Network or phylogenetic visualization of your data
+* Overlay molecular and epidemiological links
 * Visualize spatial-temporal distribution of domestic hantaviruses
-* Overlay molecular and epidemiological links 
 
 
 
