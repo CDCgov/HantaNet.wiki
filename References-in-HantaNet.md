@@ -1,10 +1,10 @@
 ### Description of reference dataset
 * Three reference gene modules for the hantavirus segmented genome: **Small** (nucleocapsid), **Medium** (glycoprotein), **Large** (RNA-dependent RNA polymerase)
-* Reference datasets contain curated metadata and fasta files of aligned sequences (sourced from GenBank/ViPR)
-* Clean and complete gene coding sequence (CDS); stop codon removed
+* Contain curated metadata and fasta files of aligned sequences (sourced from GenBank/ViPR)
+* Metadata files include strain classification of domestic hantaviruses (SNV, NYV, SEOV, etc)
+* Fasta files include clean and complete gene coding sequence (CDS); stop codon removed
 * NCBI Accession ID is used to match the metadata with the sequence data
 * The same Virus ID is assigned to Small, Medium and Large gene sequences belonging to the same virus
-* Metadata files include strain classification of domestic hantaviruses (SNV, NYV, SEOV, etc)
 * Reference collection dates: 1982 – 2017
 
 ### View options available
