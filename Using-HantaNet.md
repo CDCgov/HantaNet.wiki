@@ -23,8 +23,15 @@
 
 _**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wiki/Sequence-Alignment-Protocols#aligning-sequences-using-mafft-multiple-alignment-using-fast-fourier-transform) for instructions on how to use MAFFT to align your sequences against the HantaNet's reference alignment**_
  
-8. If needed, repeat steps 1-4 to load the new fasta alignment *.fas* and metadata *.csv* files _**(New metadata files are recommended to add additional features to the new sequences in the network visualizations but not required for classification)**_
+8. If needed, repeat steps 1-4 to load the new aligned FASTA *.fas* and metadata *.csv* files _**(New metadata files are recommended to add additional features to the new sequences in the network visualizations but not required for classification)**_
 
-9. Once loaded, hit **Launch**
+9. Once loaded, click **Launch**
 
-10. On the main menu, click **Settings** and adjust *Filtering Threshold* (genetic distance) and additional parameters as needed.
+10. The reference network is loaded with the new sequences; unpin nodes, re-scale the 2D network and pin nodes again 
+![image]
+
+11. On the main menu, click **Settings** and adjust *Filtering Threshold* (genetic distance) and additional parameters as needed
+![image]
+
+12. Modify the **2D Network Settings** *(Nodes, Links, Network, Polygons)* as needed
+![image]
