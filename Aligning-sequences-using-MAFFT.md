@@ -4,13 +4,16 @@ MAFFT is a multiple sequence alignment tool available for online job submissions
 
 ### Quick guide on how to use the online version of MAFTT
 
-1. Access the online MAFFT tool and follow instructions in the website https://mafft.cbrc.jp/alignment/server/add_fragments.html?frommanual
-1. Upload a zip file with the test dataset in .txt format into the "Fragmentary sequence(s)" box
+1. Access the online MAFFT tool and follow instructions in the website https://mafft.cbrc.jp/alignment/server/add_fragments.html
+1. Upload the reference dataset in *.txt format* into the "**Existing alignment**" box
+1. Upload the test dataset in *.txt format* into the "**Fragmentary sequence(s)**" box
 1. Provide a job name and email address to get results by email
-1. Change the following parameters in Advanced Settings for the MAFFT alignment:
+1. Change the following parameters in "**Advanced Settings**" for the MAFFT alignment:
 
-* select Scoring matrix for nucleotide sequences: 20PAM
-* select (nwildcard) N is treated like a wildcard (this option keeps "N" runs aligned)
+* "**Remove uninformative sequences**": select **100% (Nothing removed)** or adjust *to remove sequences that have ambiguous letters*
+* "**Keep alignment length**": select **Yes** *to delete insertions in the test dataset to keep the alignment length the same as the reference alignment*; select **--compactmapout** *to output the positions of insertions in added sequences and in the reference alignment*
+* "**Strategy**": select **Auto**
+* "**Parameters**": select *Scoring matrix for nucleotide sequences*: **200PAM**; select *(nwildcard) N is treated like a wildcard* (this option keeps "N" runs aligned)
 
 5. MAFFT will send email with results within one hour of job submission (depending on server status)
 6. Save alignment as a FASTA file
@@ -22,7 +25,9 @@ Download MAFFT 7 (version 7.475, 2020/Nov) from the MAFFT-CBRC website and follo
 These steps were done using a PC with the following description:
 
 **Manufacturer**: Dell Inc.
+
 **PC Model**: Latitude 7400 2-in-1 Serial N Total RAM: 16127 MB
+
 **Drive C Capacity**: 487246 MB (77% free)
   
 1. Download the MAFFT zip folder and follow the installation instructions (use the All-in-one package for Windows)
