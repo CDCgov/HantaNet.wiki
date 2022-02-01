@@ -14,6 +14,6 @@ Navigate to [https://cdcgov.github.io/HantaNet/](https://cdcgov.github.io/HantaN
 
 ![image](https://user-images.githubusercontent.com/33426295/151882845-c32eedec-6c2b-4cad-bbc5-2c732f13c4fe.png)
 
-* Select your aligned sequence file (FASTA format) 
+* Select your aligned sequence file (FASTA format) - 
 * Once loaded, hit **Launch**
 
