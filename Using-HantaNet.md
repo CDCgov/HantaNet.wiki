@@ -46,3 +46,13 @@ _**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wi
 
 ![Network-Settings](https://user-images.githubusercontent.com/71835013/152055192-ede0ea61-953c-4f68-be73-cc3231eefd7d.png)
 
+
+13. On the main menu, click **File** and **Save** to save the current view as a *.microbetrace* session file that can be shared and uploaded into MicrobeTrace or HantaNet
+
+![Save-session-file](https://user-images.githubusercontent.com/71835013/152057788-80b444ad-987f-425f-a1b3-7e21eec60aaf.png)
+
+
+14. Save customized settings as a *.microbetracestyle* file that can be uploaded onto the **Global Settings**- **Styling** menu to apply them on a new HantaNet session
+
+![Save-style-file](https://user-images.githubusercontent.com/71835013/152058710-74d219d0-be84-4877-97ca-8b9e2f0a9cd8.png)
+
