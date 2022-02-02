@@ -32,7 +32,7 @@ _**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wi
 
 9. Once loaded, click **Launch**
 
-10. The reference network is loaded with the new sequences; unpin nodes, re-scale the 2D network and pin nodes again
+10. You will see the network which includes your sequences; unpin nodes, re-scale the 2D network and pin nodes again
 
 ![Adding-new-seqs](https://user-images.githubusercontent.com/71835013/152056396-f1061056-9a06-4414-a5fb-30ae76966b66.png)
 
