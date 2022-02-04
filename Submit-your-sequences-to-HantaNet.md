@@ -1,1 +1,0 @@
-[Submit your sequences to HantaNet!](evk3@cdc.gov)
