@@ -1,1 +1,1 @@
-**Email the MicrobeTrace Team for support**: microbetrace@cdc.gov
+### Email the MicrobeTrace Team for support: microbetrace@cdc.gov
