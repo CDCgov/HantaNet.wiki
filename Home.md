@@ -4,7 +4,7 @@ Welcome to the HantaNet wiki! [Hantanet](https://cdcgov.github.io/HantaNet) is a
 
 **Hantanet:** A web application for the classification, surveillance and outbreak investigations of hantaviruses, powered by MicrobeTrace. 
 
-**Scope:** Platform for hantavirus data submission, analysis and visualization to improve hantavirus domestic surveillance, standardize and modernize diagnostics, case reporting and data sharing between the CDC and academic institutions, state and public health labs.
+**Scope:** Web platform for hantavirus data submission, analysis and visualization to improve hantavirus domestic surveillance, standardize and modernize diagnostics, case reporting and data sharing between the CDC and academic institutions, state and public health labs.
 
 **HantaNet features:**
 
