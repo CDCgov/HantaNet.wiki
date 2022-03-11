@@ -7,6 +7,7 @@ MAFFT is a multiple sequence alignment tool available for online job submissions
 1. Access the online MAFFT tool and follow instructions in the website https://mafft.cbrc.jp/alignment/server/add_fragments.html
 1. Upload the reference dataset in *.txt* format into the "**Existing alignment**" box
 1. Upload the test dataset in *.txt* format into the "**Fragmentary sequence(s)**" box
+1. Check box *Allow unusual symbols (Selenocysteine "U", Inosine "i", non-alphabetical characters, etc.)*
 1. Provide a job name and email address to get results by email
 1. Change the following parameters in "**Advanced Settings**" for the MAFFT alignment:
 
