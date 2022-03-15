@@ -12,12 +12,12 @@ MAFFT is a multiple sequence alignment tool available for online job submissions
 1. Change the following parameters in "**Advanced Settings**" for the MAFFT alignment:
 
 * "**Remove uninformative sequences**": select **100% (Nothing removed)** or adjust *to remove sequences that have ambiguous letters*
-* "**Keep alignment length**": select **Yes** *to delete insertions in the test dataset to keep the alignment length the same as the reference alignment*; select **--compactmapout** *to output the positions of insertions in added sequences and in the reference alignment*
+* "**Keep alignment length**": select **Yes** *to delete insertions in the test dataset to keep the alignment length the same as the reference alignment*
 * "**Strategy**": select **Auto**
 * "**Parameters**": select *Scoring matrix for nucleotide sequences*: **200PAM**; select *(nwildcard) N is treated like a wildcard* (this option keeps "N" runs aligned)
 
-5. MAFFT will send email with results within one hour of job submission (depending on server status)
-6. Save alignment as a *FASTA file*
+7. MAFFT will send email with results within one hour of job submission (depending on server status)
+8. Save alignment as a *FASTA file*
 
 ### Quick guide on how to download and run MAFTT in your computer
 
