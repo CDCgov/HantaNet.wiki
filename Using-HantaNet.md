@@ -12,21 +12,20 @@
 ![image](https://user-images.githubusercontent.com/33426295/151882536-146ba898-a551-4a3e-987a-3edf43211199.png)
 
 
-4. On the main menu, click **File** and **Add Data**
+4. On the main menu, click **File** and **Add Data** (options to download the reference metadata (*.csv*) and alignment (*.fas*) files are available)
 
 ![image](https://user-images.githubusercontent.com/33426295/151882845-c32eedec-6c2b-4cad-bbc5-2c732f13c4fe.png)
-
-
-5. Download the aligned FASTA *.fas* file (downloading the metadata *.csv* file is optional; use the if you want to add the new sequence metadata)
 
 ![Ref-files](https://user-images.githubusercontent.com/71835013/152055392-228fe2fe-1a85-47d3-a09a-6d0ec8bb22dc.png)
 
 
-6. Use a multiple sequence alignment tool like MAFFT to align the new sequences against the aligned reference FASTA _**(Currently, HantaNet doesn't include a multiple sequence alignment tool; new sequences must be aligned against the HantaNet's reference alignment before loading them onto HantaNet for classification)**_
+5. Download the aligned FASTA *.fas* file. Use a multiple sequence alignment tool like MAFFT to align the new sequences against the aligned reference FASTA _**(Currently, HantaNet doesn't include a multiple sequence alignment tool; new sequences must be aligned against the HantaNet's reference alignment before loading them into HantaNet for classification)**_
 
-_**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wiki/Sequence-Alignment-Protocols#aligning-sequences-using-mafft-multiple-alignment-using-fast-fourier-transform) for instructions on how to use MAFFT to align your sequences against the HantaNet's reference alignment**_
+_**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wiki/Sequence-Alignment-Protocols#aligning-sequences-using-mafft-multiple-alignment-using-fast-fourier-transform) for instructions on how to use MAFFT to align your sequences to the HantaNet's reference alignment**_
  
-7. Repeat steps 1-4 to load the new aligned FASTA *.fas* file (if loading a new sequence metadata *.csv* file, then the identifier under the *Accession_ID* field in the metadata file must match the sequence identifier in the FASTA file)
+6. We recommend to use this [Metadata Template](https://github.com/CDCgov/HantaNet/wiki/Metadata-template-for-sequence-submission-and-standardization) to create the node file with your new sequence metadata (if available). Save metadata as *.csv* file before loading to HantaNet (the identifier under the *Accession_ID* field in the metadata file must match the sequence identifier in the FASTA file)
+
+7. Repeat steps 1-4 to load the new aligned FASTA *.fas* and metadata *.csv* files. In the loading page, select **Node** for the metadata and **FASTA** for the alignment files
 
 8. Once loaded, click **Launch**
 
