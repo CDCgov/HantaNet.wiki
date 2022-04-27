@@ -17,7 +17,7 @@
 ![image](https://user-images.githubusercontent.com/33426295/151882845-c32eedec-6c2b-4cad-bbc5-2c732f13c4fe.png)
 
 
-5. Download the aligned FASTA *.fas* file (downloading the metadata *.csv* file is optional; use if you want to add the new sequence metadata)
+5. Download the aligned FASTA *.fas* file (downloading the metadata *.csv* file is optional; use the if you want to add the new sequence metadata)
 
 ![Ref-files](https://user-images.githubusercontent.com/71835013/152055392-228fe2fe-1a85-47d3-a09a-6d0ec8bb22dc.png)
 
