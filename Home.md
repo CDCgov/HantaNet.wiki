@@ -9,7 +9,7 @@ Welcome to the HantaNet wiki! [Hantanet](https://cdcgov.github.io/HantaNet) is a
 **HantaNet features:**
 
 * Pre-loaded sequence reference sets for each segment (Small, Medium and Large)
-* Complete Coding DNA Sequence (CDS); stop codon removed
+* Complete Coding Sequence (CDS); stop codon removed
 * Collection dates of reference sequences: 1982-2017
 * Datasets contain viral sequences of animal and human origin; updated regularly
 
