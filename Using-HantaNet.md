@@ -1,4 +1,4 @@
-# Classify new hantavirus sequences using the pre-loaded reference dataset
+# Analyze new hantavirus sequences using the pre-loaded reference dataset
 
 1. Navigate to [https://cdcgov.github.io/HantaNet/](https://cdcgov.github.io/HantaNet/)
 
