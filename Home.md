@@ -9,14 +9,14 @@ Welcome to the HantaNet wiki! [Hantanet](https://cdcgov.github.io/HantaNet) is a
 **HantaNet features:**
 
 * Pre-loaded sequence reference sets for each segment (Small, Medium and Large)
-* Complete Coding Sequence (CDS); stop codon removed
+* Open-reading frame; stop codon removed
 * Collection dates of reference sequences: 1982-2017
 * Datasets contain viral sequences of animal and human origin; updated regularly
 
 **What you can do:**
 
 * Subtype and classify your hantavirus sequences
-* Network or phylogenetic visualization of your data
+* Network or phylogenetic tree visualization of your data
 * Overlay molecular and epidemiological links
 * Visualize spatial-temporal distribution of hantaviruses
 
