@@ -53,3 +53,25 @@ _**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wi
 
 ![Save-style-file](https://user-images.githubusercontent.com/71835013/152058710-74d219d0-be84-4877-97ca-8b9e2f0a9cd8.png)
 
+
+# Visualize and analyze phylogenetic trees using the pre-loaded reference dataset
+
+1. Navigate to [https://cdcgov.github.io/HantaNet/](https://cdcgov.github.io/HantaNet/)
+
+2. Select the segment for the new sequences (Small, Medium or Large) in order to load the reference gene module
+
+![image](https://user-images.githubusercontent.com/33426295/151882413-2c5ff239-5013-4a02-bb3b-7f9cf6a95e84.png)
+
+
+3. The reference network is loaded
+
+![image](https://user-images.githubusercontent.com/33426295/151882536-146ba898-a551-4a3e-987a-3edf43211199.png)
+
+
+4. On the main menu, click **File** and **Add Data** (options to download the reference metadata (*.csv*) and alignment (*.fas*) files are available)
+
+![image](https://user-images.githubusercontent.com/33426295/151882845-c32eedec-6c2b-4cad-bbc5-2c732f13c4fe.png)
+
+![Ref-files](https://user-images.githubusercontent.com/71835013/152055392-228fe2fe-1a85-47d3-a09a-6d0ec8bb22dc.png)
+
+
