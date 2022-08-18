@@ -9,7 +9,7 @@
 
 3. The reference network is loaded
 
-![image](https://user-images.githubusercontent.com/33426295/151882536-146ba898-a551-4a3e-987a-3edf43211199.png)
+![image](https://user-images.githubusercontent.com/71835013/185438046-84d148d4-0b38-4a76-86d6-07abb93dcdcb.png)
 
 
 4. On the main menu, click **File** and **Add Data** (options to download the reference metadata (*.csv*) and alignment (*.fas*) files are available)
@@ -39,7 +39,7 @@ _**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wi
 ![Settings-Parameters](https://user-images.githubusercontent.com/71835013/152054780-aa98643c-9a68-4f90-9449-ebcf800db9a3.png)
 
 
-11. Modify the **2D Network Settings** *(Nodes, Links, Network, Polygons)* as needed
+11. Modify the **2D Network Settings** ![image](https://user-images.githubusercontent.com/71835013/185434415-41e2bb5d-67ab-4309-9cdc-12a1ccaed2f1.png) *(Nodes, Links, Network, Polygons)* as needed
 
 ![Network-Settings](https://user-images.githubusercontent.com/71835013/152055192-ede0ea61-953c-4f68-be73-cc3231eefd7d.png)
 
@@ -54,24 +54,42 @@ _**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wi
 ![Save-style-file](https://user-images.githubusercontent.com/71835013/152058710-74d219d0-be84-4877-97ca-8b9e2f0a9cd8.png)
 
 
-# Visualize and analyze phylogenetic trees (in progress)
+# Visualize and analyze phylogenetic trees
+
+*You can import a phylogenetic tree in NEWICK format into HantaNet. If you would like to use the reference alignments available in HantaNet with your sequences to build a phylogenetic tree using the method of your choice, make sure the reference Accession IDs match in both the metadata and Newick files. The example below shows a phylogenetic tree generated in MEGA using an M alignment containing hantavirus reference and new sequences.*
 
 1. Navigate to [https://cdcgov.github.io/HantaNet/](https://cdcgov.github.io/HantaNet/)
 
-2. Select the segment for the new sequences (Small, Medium or Large) in order to load the reference gene module
+2. Select the module (Small, Medium or Large) in order to load the reference gene module
 
 ![image](https://user-images.githubusercontent.com/33426295/151882413-2c5ff239-5013-4a02-bb3b-7f9cf6a95e84.png)
 
 
 3. The reference network is loaded
 
-![image](https://user-images.githubusercontent.com/33426295/151882536-146ba898-a551-4a3e-987a-3edf43211199.png)
+![image](https://user-images.githubusercontent.com/71835013/185438185-58169b29-319b-425c-9b09-bb3688f444cd.png)
 
 
-4. On the main menu, click **File** and **Add Data** (options to download the reference metadata (*.csv*) and alignment (*.fas*) files are available)
+4. On the main menu, click **File** and **Add Data**
 
 ![image](https://user-images.githubusercontent.com/33426295/151882845-c32eedec-6c2b-4cad-bbc5-2c732f13c4fe.png)
 
-![Ref-files](https://user-images.githubusercontent.com/71835013/152055392-228fe2fe-1a85-47d3-a09a-6d0ec8bb22dc.png)
+
+5. Load NEWICK file, select **Newick** in the loading page and click **Launch**.
+
+![image](https://user-images.githubusercontent.com/71835013/185430655-8260477b-8e6e-4fc0-9d78-9ca3f9a941ab.png)
 
 
+6. The 2D network default view is loaded.
+
+![image](https://user-images.githubusercontent.com/71835013/185432373-962c7dc7-d4e5-4f22-98d5-c2dfa0d8cb9f.png)
+
+
+7. On the main menu, click **View** and select *Phylogenetic Tree*.
+
+![image](https://user-images.githubusercontent.com/71835013/185432695-6c391517-7e4d-41b9-a46d-f9f6c65661a0.png)
+
+
+8. A new tab will open with the phylogenetic tree view. Use the **Tree View Settings** ![image](https://user-images.githubusercontent.com/71835013/185434415-41e2bb5d-67ab-4309-9cdc-12a1ccaed2f1.png) to customize the view.
+
+![image](https://user-images.githubusercontent.com/71835013/185433721-3146093e-9243-4841-94e7-7f4122174c7d.png)
