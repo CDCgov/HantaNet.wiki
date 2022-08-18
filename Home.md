@@ -20,6 +20,7 @@ Welcome to the HantaNet wiki! [Hantanet](https://cdcgov.github.io/HantaNet) is a
 * Overlay molecular and epidemiological links
 * Visualize spatial-temporal distribution of hantaviruses
 
+Navigate to [https://cdcgov.github.io/HantaNet/](https://cdcgov.github.io/HantaNet/)
 
 
 
