@@ -56,7 +56,7 @@ _**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wi
 
 # Visualize and analyze phylogenetic trees
 
-*You can import a phylogenetic tree in NEWICK format into HantaNet. If you would like to use the reference alignments available in HantaNet with your sequences to build a phylogenetic tree using the method of your choice, make sure the reference Accession IDs match in both the metadata and Newick files. The example below shows a phylogenetic tree generated in MEGA using an M alignment containing hantavirus reference and new sequences.*
+*You can import a phylogenetic tree in NEWICK format into HantaNet. If you would like to use the reference alignments available in HantaNet with your sequences to build a phylogenetic tree using the method of your choice, make sure the reference Accession IDs match in both the metadata and Newick files. The example below shows a phylogenetic tree generated in MEGA using an M gene alignment of hantavirus reference and new sequences.*
 
 1. Navigate to [https://cdcgov.github.io/HantaNet/](https://cdcgov.github.io/HantaNet/)
 
@@ -91,5 +91,4 @@ _**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wi
 
 
 8. A new tab will open with the phylogenetic tree view. Use the **Tree View Settings** ![image](https://user-images.githubusercontent.com/71835013/185434415-41e2bb5d-67ab-4309-9cdc-12a1ccaed2f1.png) to customize the view.
-
 ![image](https://user-images.githubusercontent.com/71835013/185433721-3146093e-9243-4841-94e7-7f4122174c7d.png)
