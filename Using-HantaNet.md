@@ -7,7 +7,7 @@
 ![image](https://user-images.githubusercontent.com/33426295/151882413-2c5ff239-5013-4a02-bb3b-7f9cf6a95e84.png)
 
 
-3. The reference network is loaded
+3. The reference 2D network is loaded
 
 ![image](https://user-images.githubusercontent.com/71835013/185438046-84d148d4-0b38-4a76-86d6-07abb93dcdcb.png)
 
@@ -65,7 +65,7 @@ _**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wi
 ![image](https://user-images.githubusercontent.com/33426295/151882413-2c5ff239-5013-4a02-bb3b-7f9cf6a95e84.png)
 
 
-3. The reference network is loaded
+3. The reference 2D network is loaded
 
 ![image](https://user-images.githubusercontent.com/71835013/185438185-58169b29-319b-425c-9b09-bb3688f444cd.png)
 
