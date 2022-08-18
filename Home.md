@@ -15,12 +15,14 @@ Welcome to the HantaNet wiki! [Hantanet](https://cdcgov.github.io/HantaNet) is a
 
 **What you can do:**
 
-* Subtype and classify your hantavirus sequences
-* Network or phylogenetic tree visualization of your data
+* [Subtype and classify your hantavirus sequences](https://github.com/CDCgov/HantaNet/wiki/Using-HantaNet#analyze-new-hantavirus-sequences-using-the-pre-loaded-reference-dataset)
+* [Network or phylogenetic tree visualization of your data](https://github.com/CDCgov/HantaNet/wiki/Using-HantaNet#analyze-new-hantavirus-sequences-using-the-pre-loaded-reference-dataset)
 * Overlay molecular and epidemiological links
 * Visualize spatial-temporal distribution of hantaviruses
 
-Navigate to [https://cdcgov.github.io/HantaNet/](https://cdcgov.github.io/HantaNet/)
+Navigate to 
+
+
 
 
 
