@@ -54,7 +54,7 @@ _**Refer to [Sequence Alignment Protocols](https://github.com/CDCgov/HantaNet/wi
 ![Save-style-file](https://user-images.githubusercontent.com/71835013/152058710-74d219d0-be84-4877-97ca-8b9e2f0a9cd8.png)
 
 
-# Visualize and analyze phylogenetic trees using the pre-loaded reference dataset
+# Visualize and analyze phylogenetic trees (in progress)
 
 1. Navigate to [https://cdcgov.github.io/HantaNet/](https://cdcgov.github.io/HantaNet/)
 
