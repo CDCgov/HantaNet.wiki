@@ -40,4 +40,5 @@ These steps were done using a PC with the following description:
 8. Write “**3**” to select the output format *Fasta format / Sorted* (saves aligned sequences in sorted order and *FASTA format*) and press **ENTER**
 9. Write “**1**” to select *--auto strategy* (MAFFT will choose the best alignment option) and press **ENTER**
 10. Write "**--thread -1**" in the argument option (if needed, a list of additional arguments can be found here: [https://mafft.cbrc.jp/alignment/software/manual/manual.html#lbAI](https://mafft.cbrc.jp/alignment/software/manual/manual.html#lbAI))
-11. Inspect your MAFFT alignment using an alignment editor to confirm it matches the reference alignment available in HantaNet.
+
+**Note** Before loading FASTA alignments into HantaNet, inspect the MAFFT alignment using an alignment editor to confirm that new sequences were aligned correctly against the reference alignment available in HantaNet.
