@@ -1,2 +1,2 @@
 ### _**Submit your sequences to HantaNet!**_
-**Please fill out the [Metadata and Sequence Submission Form] (https://github.com/CDCgov/HantaNet/wiki/Metadata-template-for-sequence-submission) Shannon Whitmer: evk3@cdc.gov**
+**Please email the [Metadata and Sequence Submission Form](https://github.com/CDCgov/HantaNet/wiki/Metadata-and-Sequence-Submission-Form) to Shannon Whitmer: evk3@cdc.gov** 
