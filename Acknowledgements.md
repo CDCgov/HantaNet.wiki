@@ -1,4 +1,4 @@
-## Hantanet project management, reference datasets and gene module visualizations 
+## HantaNet project management, reference datasets and gene module visualizations 
 Roxana Cintron
 
 ## MicrobeTrace team (past and current)
