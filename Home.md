@@ -1,8 +1,8 @@
-Welcome to the HantaNet Wiki! [Hantanet](https://cdcgov.github.io/HantaNet) is a standalone Hantavirus data visualization engine, powered by MicrobeTrace. This site shows you a specific use-case scenario for [MicrobeTrace](https://github.com/CDCgov/MicrobeTrace/wiki), which is a free, secure web-browser based visualization tool that facilitates the integration and analysis of surveillance, epidemiologic and genetic data.
+Welcome to the HantaNet Wiki! [HantaNet](https://cdcgov.github.io/HantaNet) is a standalone Hantavirus data visualization engine, powered by MicrobeTrace. This site shows you a specific use-case scenario for [MicrobeTrace](https://github.com/CDCgov/MicrobeTrace/wiki), which is a free, secure web-browser based visualization tool that facilitates the integration and analysis of surveillance, epidemiologic and genetic data.
 
 [Hantaviruses](https://www.cdc.gov/hantavirus/) are RNA viruses with a segmented genome that are shed via urine, feces, and saliva from an infected animal host and spread to people via aerosolized virus-containing particles. Each hantavirus strain is predominantly associated with one rodent species or few closely related species. **Hantavirus Pulmonary Syndrome (HPS)** is a respiratory disease caused by "New World" hantaviruses (e.g. *Sin Nombre Virus*) and **Hemorrhagic Fever with Renal Syndrome (HFRS)** is caused by "Old World" hantaviruses (e.g. *Seoul Virus*). Studies have shown that "New World" and "Old World" hantaviruses are phylogenetically distinct. 
 
-**[Hantanet](https://cdcgov.github.io/HantaNet):** A web application for the classification, surveillance and outbreak investigations of hantaviruses, powered by MicrobeTrace. 
+**[HantaNet](https://cdcgov.github.io/HantaNet):** A web application for the classification, surveillance and outbreak investigations of hantaviruses, powered by MicrobeTrace. 
 
 **Scope:** Web platform for hantavirus data submission, analysis and visualization to improve hantavirus domestic surveillance, standardize and modernize diagnostics, case reporting and data sharing between the CDC and academic institutions, state and public health labs.
 
