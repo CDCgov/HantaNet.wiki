@@ -2,7 +2,7 @@ Welcome to the HantaNet Wiki! [HantaNet](https://cdcgov.github.io/HantaNet) is a
 
 [Hantaviruses](https://www.cdc.gov/hantavirus/) are RNA viruses with a segmented genome that are shed via urine, feces, and saliva from an infected animal host and spread to people via aerosolized virus-containing particles. Each hantavirus strain is predominantly associated with one rodent species or few closely related species. **Hantavirus Pulmonary Syndrome (HPS)** is a respiratory disease caused by "New World" hantaviruses (e.g. *Sin Nombre Virus*) and **Hemorrhagic Fever with Renal Syndrome (HFRS)** is caused by "Old World" hantaviruses (e.g. *Seoul Virus*). Studies have shown that "New World" and "Old World" hantaviruses are phylogenetically distinct. 
 
-Please see our [publication](https://www.mdpi.com/2546460) entitled *[HantaNet](https://cdcgov.github.io/HantaNet): A New MicrobeTrace Application for Hantavirus Classification, Genomic Surveillance, Epidemiology and Outbreak Investigations.* 
+Please see our [publication](https://www.mdpi.com/2546460) entitled *HantaNet: A New MicrobeTrace Application for Hantavirus Classification, Genomic Surveillance, Epidemiology and Outbreak Investigations.* 
 
 **Scope:** Web platform for hantavirus data submission, analysis and visualization to improve hantavirus domestic surveillance, standardize and modernize diagnostics, case reporting and data sharing between the CDC and academic institutions, state and public health labs.
 
