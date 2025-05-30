@@ -21,4 +21,5 @@ Please check out our [publication](https://www.mdpi.com/2546460) titled *HantaNe
 * Visualize spatiotemporal distribution of hantaviruses
 
 
-***HantaNet Project Contacts:*** *Roxana Cintron (vrw7@dc.gov), Shannon Whitmer (evk3@cdc.gov), Joel Montgomery (ztq9@cdc.gov), Bill Switzer (bis3@cdc.gov)*
+***HantaNet Project Contacts:*** *Roxana Cintron (vrw7@dc.gov), Shannon Whitmer (evk3@cdc.gov),
+                                  Joel Montgomery (ztq9@cdc.gov), Bill Switzer (bis3@cdc.gov)*
