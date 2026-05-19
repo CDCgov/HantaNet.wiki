@@ -7,7 +7,7 @@
 ![image](https://user-images.githubusercontent.com/33426295/151882413-2c5ff239-5013-4a02-bb3b-7f9cf6a95e84.png)
 
 
-3. The reference 2D network is loaded (updated in 2026 to include published sequences of Andes virus from ship outbreak (e.g. PZ385163))
+3. The reference 2D network is loaded (included the published sequence from the 2026 Andes ship outbreak, isolate ANDV/Switzerland/Hu-3337/2026)
 
 <img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/511af79e-d267-4480-8a4a-a7c07fa43fac" />
 
