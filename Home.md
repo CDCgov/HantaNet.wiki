@@ -22,7 +22,7 @@ _As of May 11, 2026, HantaNet has received more than 600 visitors, including ove
 
 * Pre-loaded sequence reference sets for each segment (Small, Medium and Large)
 * Open-reading frame; stop codon removed
-* Collection dates of reference sequences: 1982-2017 (currently loading new Andes outbreak sequences)
+* Collection dates of reference sequences: 1982-2026 (included published sequence of 2026 Andes ship outbreak)
 * Datasets contain viral sequences of animal and human origin
 
 **What you can do:**
