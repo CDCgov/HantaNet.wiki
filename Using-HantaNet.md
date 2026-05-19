@@ -7,10 +7,9 @@
 ![image](https://user-images.githubusercontent.com/33426295/151882413-2c5ff239-5013-4a02-bb3b-7f9cf6a95e84.png)
 
 
-3. The reference 2D network is loaded
+3. The reference 2D network is loaded (updated in 2026 to include published sequences of Andes virus from ship outbreak (e.g. PZ385163))
 
-![image](https://user-images.githubusercontent.com/71835013/185438046-84d148d4-0b38-4a76-86d6-07abb93dcdcb.png)
-
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/511af79e-d267-4480-8a4a-a7c07fa43fac" />
 
 4. On the main menu, click **File** and **Add Data** (options to download the reference metadata (*.csv*) and alignment (*.fas*) files are available)
 
