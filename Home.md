@@ -20,14 +20,14 @@ _As of May 2026, HantaNet has received more than 1.1K visitors, including over 9
 
 **HantaNet features:**
 
-* Pre-loaded sequence reference sets for each segment (Small, Medium and Large)
+* Pre-loaded nucleotide sequence reference sets for each gene segment (Small, Medium and Large)
 * Open-reading frame; stop codon removed
 * Collection dates of reference sequences: 1982-2026 (included the published sequence from the 2026 Andes ship outbreak, isolate ANDV/Switzerland/Hu-3337/2026)
 * Datasets contain viral sequences of animal and human origin
 
 **What you can do:**
 
-* Download the Hantavirus S, M and L gene segment reference dataset to use as a template for building your own alignments, then re-upload into HantaNet
+* Download the Hantavirus S, M and L gene segment reference dataset to use as a [template for building your own alignments](https://github.com/CDCgov/HantaNet/wiki/Sequence-Alignment-Protocols), then re-upload into HantaNet
 * [Subtype and classify your hantavirus sequences](https://github.com/CDCgov/HantaNet/wiki/Using-HantaNet#analyze-new-hantavirus-sequences-using-the-pre-loaded-reference-dataset)
 * [Network or phylogenetic tree visualization of your data](https://github.com/CDCgov/HantaNet/wiki/Using-HantaNet#visualize-and-analyze-phylogenetic-trees)
 * Overlay molecular and epidemiological links
